@@ -1,6 +1,5 @@
 {
-	"file": "00B8052977CF6C75",
-	"type": "JSON",
+	"id": "[assembly:/_pro/online/default/cloudstorage/resources/menusystem/elements/contract/hitscategory_contracts.json].pc_json",
 	"patch": [
 		{
 			"op": "replace",

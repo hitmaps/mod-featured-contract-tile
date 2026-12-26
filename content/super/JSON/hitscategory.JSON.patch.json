@@ -1,6 +1,5 @@
 {
-	"file": "00E73744A630957C",
-	"type": "JSON",
+	"id": "[assembly:/_pro/online/default/cloudstorage/resources/menusystem/elements/contract/hitscategory.json].pc_json",
 	"patch": [
 		{
 			"op": "add",
@@ -20,9 +19,7 @@
 						"case": "not_completed",
 						"return": "$loc UI_MENU_PAGE_CHALLENGES_NOT_COMPLETED"
 					},
-					{
-						"default": "$loc UI_MENU_PAGE_NO_FILTER"
-					}
+					{ "default": "$loc UI_MENU_PAGE_NO_FILTER" }
 				]
 			}
 		},
@@ -92,9 +89,7 @@
 												"case": "not_completed",
 												"return": 2
 											},
-											{
-												"default": 0
-											}
+											{ "default": 0 }
 										]
 									}
 								},
