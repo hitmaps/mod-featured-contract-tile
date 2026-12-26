@@ -3,10 +3,12 @@
 	"name": "Featured Contracts Improvements",
 	"description": "Adds the ability to filter featured contracts and adds a tile to the featured contracts menu when viewing the Mission Accomplished screen",
 	"authors": ["MrMike"],
-	"version": "1.1.0",
-	"frameworkVersion": "3.0.2",
+	"version": "1.2.0",
+	"frameworkVersion": "3.0.5",
 	"url": "https://github.com/hitmaps/mod-featured-contract-tile",
-	"conditions": { "supportedGames": ["h3"] },
+	"conditions": {
+		"supportedGames": ["h3"]
+	},
 	"data": {
 		"contentFolders": ["content"],
 		"localisation": {
